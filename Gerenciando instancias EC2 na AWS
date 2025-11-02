@@ -1,1 +1,21 @@
-README.md
+ Descrição
+Este projeto foi desenvolvido como parte do desafio do curso, com o objetivo de demonstrar a criação, acesso e gerenciamento de instâncias EC2 na AWS. Além disso, documenta as práticas realizadas utilizando o GitHub como ferramenta de compartilhamento técnico.
+
+Objetivos de Aprendizagem
+- Criar e acessar instâncias EC2 em ambiente público
+- Conectar via SSH utilizando chave `.pem`
+- Configurar segurança da instância (liberação da porta 22)
+- Documentar práticas técnicas no GitHub
+
+ Etapas Realizadas
+1. Criação da instância EC2 no console da AWS
+2. Configuração do grupo de segurança para liberar acesso via SSH
+3. Geração e download da chave de acesso `.pem`
+4. Conexão via terminal usando SSH
+5. Criação do repositório público no GitHub
+6. Documentação das práticas realizadas
+
+Comandos Utilizados
+```bash
+ssh -i "minha-chave.pem" ec2-user@ip-da-instancia
+chmod 400 minha-chave.pem
